@@ -1,0 +1,2 @@
+This repository is created for the SE3022 Case Study Project.
+It demonstrates Git repository management, branching, merging, and conflict resolution.
